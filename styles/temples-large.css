@@ -1,0 +1,49 @@
+@media screen and (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+
+  nav {
+    position: static;
+    display: block !important;
+    background-color: transparent;
+  }
+
+  nav ul {
+    flex-direction: row;
+    gap: 0.5rem;
+  }
+
+  nav ul li {
+    border-bottom: none;
+  }
+
+  nav ul li a {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+  }
+
+  .temple-gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  main h2 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  header h1 {
+    font-size: 1.75rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  main {
+    padding: 3rem 2rem;
+  }
+
+  .temple-gallery {
+    gap: 2.5rem;
+  }
+}

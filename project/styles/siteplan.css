@@ -141,6 +141,26 @@ li {
   font-weight: 700;
 }
 
+.heading-sample {
+  font-family: "Merriweather", serif;
+  color: var(--primary-green);
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+
+.sample-description {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.9rem;
+  color: var(--text-medium);
+}
+
+.body-sample {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  margin: 0;
+  color: var(--text-dark);
+}
+
 .wireframe-container {
   display: grid;
   grid-template-columns: 1fr;

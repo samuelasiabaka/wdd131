@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Test your knowledge of Nigeria's demographics with our interactive quiz. Compete for the top spot on the leaderboard."
+    />
+    <meta name="author" content="Samuel Asiabaka" />
+    <title>Quiz Challenge — Nigeria Demographics Explorer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
+    <script src="script/quiz.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-icon" aria-hidden="true">NG</span>
+          <span>Nigeria Demographics</span>
+        </a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          &#9776;
+        </button>
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="quiz.html" class="active">Quiz</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Page Header -->
+      <div class="page-header">
+        <div class="container">
+          <h1>Demographics Quiz Challenge</h1>
+          <p>
+            Test your knowledge of Nigeria's population, states, ethnic groups,
+            and languages. Can you make it to the top of the leaderboard?
+          </p>
+        </div>
+      </div>
+
+      <!-- Quiz Section -->
+      <section class="quiz-section">
+        <div class="container">
+          <div class="quiz-container">
+            <!-- Start Screen -->
+            <div class="quiz-start" id="quizStart">
+              <h2>Ready to Challenge Yourself?</h2>
+              <p class="quiz-intro">
+                Answer 10 questions about Nigeria's demographics. Each question
+                has four possible answers - only one is correct.
+              </p>
+
+              <div class="quiz-rules">
+                <h3>Quiz Rules</h3>
+                <ul>
+                  <li>10 multiple-choice questions</li>
+                  <li>Each correct answer is worth 1 point</li>
+                  <li>You will see a fun fact after each answer</li>
+                  <li>Your score can be saved to the local leaderboard</li>
+                  <li>No time limit - take your time!</li>
+                </ul>
+              </div>
+
+              <button class="btn btn-primary quiz-btn" id="startBtn">
+                Start Quiz
+              </button>
+            </div>
+
+            <!-- Question Screen -->
+            <div class="quiz-question" id="quizQuestion">
+              <div class="question-counter" id="questionCounter">
+                Question 1 of 10
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar" width="0%"></div>
+              </div>
+
+              <h2 class="question-text" id="questionText">
+                Question text goes here
+              </h2>
+
+              <div class="answers-grid" id="answersGrid">
+                <!-- Answers rendered by JavaScript -->
+              </div>
+
+              <div class="feedback-message" id="feedbackMessage"></div>
+              <div class="fact-box" id="factBox" style="display: none"></div>
+
+              <div style="text-align: center">
+                <button
+                  class="btn btn-primary"
+                  id="nextBtn"
+                  style="display: none"
+                >
+                  Next Question →
+                </button>
+              </div>
+            </div>
+
+            <!-- Results Screen -->
+            <div class="quiz-results" id="quizResults">
+              <h2>Quiz Complete!</h2>
+              <div class="score-circle">
+                <div class="score-number" id="scoreNumber">0/10</div>
+                <div class="score-label">Your Score</div>
+              </div>
+              <p class="score-message" id="scoreMessage"></p>
+              <p class="score-detail quiz-intro" id="scoreDetail"></p>
+
+              <div class="results-buttons">
+                <button class="btn btn-primary" id="restartBtn">
+                  Try Again
+                </button>
+                <a href="explore.html" class="btn btn-secondary"
+                  >Explore States</a
+                >
+              </div>
+
+              <!-- Save Score Form -->
+              <form class="save-score-form" id="saveScoreForm">
+                <h3 style="text-align: center; margin-bottom: 1rem">
+                  Save Your Score
+                </h3>
+                <div class="form-group">
+                  <label for="playerName">Your Name</label>
+                  <input
+                    type="text"
+                    id="playerName"
+                    placeholder="Enter your name"
+                    required
+                  />
+                </div>
+                <button type="submit" class="btn btn-primary" width="100%">
+                  Save to Leaderboard
+                </button>
+              </form>
+
+              <!-- Leaderboard -->
+              <div class="leaderboard">
+                <h3>🏆 Leaderboard</h3>
+                <table class="leaderboard-table">
+                  <thead>
+                    <tr>
+                      <th>Rank</th>
+                      <th>Name</th>
+                      <th>Score</th>
+                      <th>Date</th>
+                    </tr>
+                  </thead>
+                  <tbody id="leaderboardBody">
+                    <!-- Leaderboard rendered by JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          &copy; <span id="year"></span> Nigeria Demographics Explorer Project
+          by Samuel Chinedu Asiabaka
+        </p>
+        <p><a href="references.html">References & Citations</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

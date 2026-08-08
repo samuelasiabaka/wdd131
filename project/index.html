@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Nigeria's demographics including population, ethnic groups, languages, and state-by-state data through interactive tools and quizzes. Final project for WDD 131 by Samuel Asiabaka."
+    />
+    <meta name="author" content="Samuel Asiabaka" />
+    <title>Nigeria Demographics Explorer - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
+    <script src="script/index.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-icon" aria-hidden="true">NG</span>
+          <span>Nigeria Demographics</span>
+        </a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          &#9776;
+        </button>
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html" class="active">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="quiz.html">Quiz</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Discover Nigeria's Diversity</h1>
+            <p>
+              Explore the demographics of Africa's most populous nation. From
+              ethnic groups to state populations, uncover the data that defines
+              Nigeria.
+            </p>
+            <div class="hero-buttons">
+              <a href="explore.html" class="btn btn-primary">Explore States</a>
+              <a
+                href="quiz.html"
+                class="btn btn-outline"
+                style="color: white; border-color: white"
+                >Take the Quiz</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="stats-section">
+        <div class="container">
+          <div class="stats-grid">
+            <article class="stat-card">
+              <div class="stat-number" data-target="230">0</div>
+              <div class="stat-label">Million Population</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-number" data-target="37">0</div>
+              <div class="stat-label">States & FCT</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-number" data-target="500">0</div>
+              <div class="stat-label">Languages Spoken</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-number" data-target="250">0</div>
+              <div class="stat-label">Ethnic Groups</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about-section">
+        <div class="container">
+          <h2>Why Nigeria's Demographics Matter</h2>
+          <p class="lead">
+            Nigeria is not just Africa's most populous country — it is one of
+            the most culturally diverse nations on Earth. Understanding its
+            demographics is key to understanding its future.
+          </p>
+
+          <div class="features-grid">
+            <article class="feature-item">
+              <div class="feature-icon" aria-hidden="true">🌍</div>
+              <div>
+                <h4>Geographic Scale</h4>
+                <p>
+                  Covering over 923,000 square kilometers, Nigeria spans six
+                  distinct geopolitical zones, each with unique cultural and
+                  environmental characteristics.
+                </p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <div class="feature-icon" aria-hidden="true">👥</div>
+              <div>
+                <h4>Ethnic Diversity</h4>
+                <p>
+                  With over 250 ethnic groups, the three largest — Hausa-Fulani,
+                  Yoruba, and Igbo — make up approximately 68% of the
+                  population.
+                </p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <div class="feature-icon" aria-hidden="true">📈</div>
+              <div>
+                <h4>Rapid Growth</h4>
+                <p>
+                  Nigeria's population is projected to reach nearly 400 million
+                  by 2050, making it the world's third most populous country.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Did You Know Section -->
+      <section class="dyk-section">
+        <div class="container">
+          <div class="dyk-grid">
+            <div class="dyk-image">
+              <img
+                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=80"
+                alt="A vibrant Nigerian market scene representing the country's cultural diversity"
+                loading="lazy"
+                width="800"
+                height="533"
+              />
+            </div>
+            <div class="dyk-content">
+              <h2>Did You Know?</h2>
+              <ul>
+                <li>
+                  Nigeria has more than <strong>500 living languages</strong>,
+                  making it one of the most linguistically diverse countries in
+                  the world.
+                </li>
+                <li>
+                  The <strong>Hausa language</strong> is spoken by over 50
+                  million people as a first or second language across West
+                  Africa.
+                </li>
+                <li>
+                  Nigeria's <strong>median age</strong> is just 18 years, making
+                  it one of the youngest populations globally.
+                </li>
+                <li>
+                  The <strong>Federal Capital Territory</strong> of Abuja was
+                  purpose-built in the 1980s to replace Lagos as the capital.
+                </li>
+                <li>
+                  Nigeria is home to <strong>Nollywood</strong>, the
+                  second-largest film industry in the world by number of films
+                  produced.
+                </li>
+              </ul>
+              <a href="explore.html" class="btn btn-secondary"
+                >Start Exploring</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="cta-section">
+        <div class="container">
+          <h2>Test Your Knowledge</h2>
+          <p>
+            Think you know Nigeria? Take our interactive quiz and challenge
+            yourself on population, ethnic groups, states, and more.
+          </p>
+          <a href="quiz.html" class="btn btn-primary">Take the Quiz</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Nigeria Demographics Explorer Project by Samuel Chinedu Asiabaka</p>
+        <p><a href="references.html">References & Citations</a></p>
+      </div>
+    </footer>
+    </script>
+  </body>
+</html>

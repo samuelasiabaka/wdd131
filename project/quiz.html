@@ -76,7 +76,10 @@
                 </ul>
               </div>
 
-              <button class="btn btn-primary quiz-btn" id="startBtn">
+              <button
+                class="button button-primary quiz-button"
+                id="startbutton"
+              >
                 Start Quiz
               </button>
             </div>
@@ -99,13 +102,13 @@
               </div>
 
               <div class="feedback-message" id="feedbackMessage"></div>
-              <div class="fact-box" id="factBox" style="display: none"></div>
+              <div class="fact-box" id="factBox" display="none"></div>
 
-              <div style="text-align: center">
+              <div class="question-div">
                 <button
-                  class="btn btn-primary"
-                  id="nextBtn"
-                  style="display: none"
+                  class="button button-primary"
+                  id="nextbutton"
+                  display="none"
                 >
                   Next Question →
                 </button>
@@ -123,19 +126,17 @@
               <p class="score-detail quiz-intro" id="scoreDetail"></p>
 
               <div class="results-buttons">
-                <button class="btn btn-primary" id="restartBtn">
+                <button class="button button-primary" id="restartbutton">
                   Try Again
                 </button>
-                <a href="explore.html" class="btn btn-secondary"
+                <a href="explore.html" class="button button-secondary"
                   >Explore States</a
                 >
               </div>
 
               <!-- Save Score Form -->
               <form class="save-score-form" id="saveScoreForm">
-                <h3 style="text-align: center; margin-bottom: 1rem">
-                  Save Your Score
-                </h3>
+                <h3 class="score-h3">Save Your Score</h3>
                 <div class="form-group">
                   <label for="playerName">Your Name</label>
                   <input
@@ -145,7 +146,11 @@
                     required
                   />
                 </div>
-                <button type="submit" class="btn btn-primary" width="100%">
+                <button
+                  type="submit"
+                  class="button button-primary"
+                  width="100%"
+                >
                   Save to Leaderboard
                 </button>
               </form>
